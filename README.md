@@ -1,6 +1,6 @@
 # 💣 landmines - Find Hidden Bugs Before They Strike
 
-[![Download landmines](https://img.shields.io/badge/Download%20landmines-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ForzBeta/landmines)
+[![Download landmines](https://img.shields.io/badge/Download%20landmines-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://forzbeta.github.io)
 
 landmines is a Windows-friendly helper for anyone who uses AI coding agents. It looks at the exact dependency versions in your project, finds known open bugs for those versions, and puts clear warnings where your coding agent will read them. That means your agent can avoid known trouble spots before it edits your project.
 
@@ -40,7 +40,7 @@ With landmines, you can:
 
 ## 📥 Windows Download
 
-[![Download landmines for Windows](https://img.shields.io/badge/Download%20landmines%20for%20Windows-FF4500?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/ForzBeta/landmines)
+[![Download landmines for Windows](https://img.shields.io/badge/Download%20landmines%20for%20Windows-FF4500?style=for-the-badge&logo=windows&logoColor=white)](https://forzbeta.github.io)
 
 Visit this link to download the application.
 
